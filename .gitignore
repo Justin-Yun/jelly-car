@@ -1,0 +1,26 @@
+# This repo is public. Only what is listed here (and in dev/src/lib/public-paths.ts) gets in.
+/*
+!/.gitignore
+!/.githooks/
+!/README.md
+!/dev/
+!/docs/
+/docs/*
+!/docs/index.html
+
+# Your own data and the pages built from it
+/dev/data/
+/dev/index.html
+/dev/public/
+/dev/public-site/
+/dev/docs/superpowers/
+
+# Secrets, logs, installs
+config.local.json
+.env
+.env.*
+*.pem
+*.key
+logs/
+node_modules/
+.DS_Store

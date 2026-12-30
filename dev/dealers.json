@@ -1,0 +1,53 @@
+[
+  {
+    "key": "mountain",
+    "name": "Mountain Hyundai",
+    "city": "Denver",
+    "site": "https://www.themountainhyundai.com",
+    "usedUrl": "https://www.themountainhyundai.com/search/used/?tp=used&q=ioniq"
+  },
+  {
+    "key": "planet",
+    "name": "Planet Hyundai",
+    "city": "Golden",
+    "site": "https://www.planethyundai.com",
+    "usedUrl": "https://www.planethyundai.com/inventory/used/hyundai/ioniq-5"
+  },
+  {
+    "key": "schomp",
+    "name": "Schomp Hyundai",
+    "city": "Aurora",
+    "site": "https://schomphyundai.com",
+    "usedUrl": "https://schomphyundai.com/collections/used-inventory?q=ioniq"
+  },
+  {
+    "key": "arapahoe",
+    "name": "Arapahoe Hyundai",
+    "city": "Centennial",
+    "site": "https://www.arapahoehyundai.com",
+    "usedUrl": "https://www.arapahoehyundai.com/used-inventory/index.htm?model=IONIQ+5"
+  },
+  {
+    "key": "mcdonald",
+    "name": "McDonald Hyundai",
+    "city": "Highlands Ranch",
+    "site": "https://www.mcdonaldhyundai.com",
+    "usedUrl": "https://www.mcdonaldhyundai.com/used-vehicles/?q=ioniq%205%20limited"
+  },
+  {
+    "key": "phillong-chapelhills",
+    "name": "Phil Long Hyundai of Chapel Hills",
+    "city": "Colorado Springs",
+    "site": "https://www.coloradospringshyundai.com",
+    "usedUrl": "https://www.coloradospringshyundai.com/used-inventory/index.htm?model=IONIQ+5",
+    "skipDistanceCheck": true
+  },
+  {
+    "key": "phillong-motorcity",
+    "name": "Phil Long Hyundai of Motor City",
+    "city": "Colorado Springs",
+    "site": "https://www.hyundaicoloradosprings.com",
+    "usedUrl": "https://www.hyundaicoloradosprings.com/used-inventory/index.htm?model=IONIQ+5",
+    "skipDistanceCheck": true
+  }
+]

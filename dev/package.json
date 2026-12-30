@@ -1,0 +1,26 @@
+{
+  "name": "jelly-car",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Used Ioniq 5 deal tracker: a local page to work from and a read-only public one.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/server/server.ts",
+    "update": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/cli/update.ts",
+    "build": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/cli/build.ts",
+    "bundle": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/cli/bundle.ts",
+    "pii-check": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/cli/pii-check.ts",
+    "typecheck": "tsc -p .",
+    "marketplace": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/cli/marketplace.ts",
+    "guards": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/cli/install-guards.ts"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,10 @@
+/* Tailwind utilities only (no reset, so the existing page styles stay as they are).
+   Every class needs the "tw:" prefix, e.g. class="tw:flex tw:gap-2". Compiled and
+   inlined by `npm run build`; nothing is loaded from the internet. */
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw);
+@source "./app.ts";
+@source "./shared.ts";
+@source "./template.html";
+@source "./public.ts";
+@source "./public.html";

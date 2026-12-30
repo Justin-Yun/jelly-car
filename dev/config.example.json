@@ -1,0 +1,13 @@
+{
+  "zip": "00000",
+  "radiusMiles": 60,
+  "urls": {
+    "autotrader": "https://www.autotrader.com/cars-for-sale/all-cars/hyundai/ioniq-5?zip={zip}&searchRadius={radius}&startYear=2024&listingTypes=USED,CERTIFIED&sortBy=derivedpriceASC&trimCodeList=IONIQ5%7CLimited&maxMileage=29999",
+    "autotempest": "https://www.autotempest.com/results?make=hyundai&model=ioniq5&minyear=2024&maxmiles=29999&zip={zip}&radius={radius}&keywords=limited"
+  },
+  "piiTerms": [
+    "Your Name",
+    "123 Your Street",
+    "Your Phone Number"
+  ]
+}

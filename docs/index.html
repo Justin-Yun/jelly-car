@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Ioniq 5 deals, Denver area</title>
+<script>
+  // Set the theme before paint to avoid a flash. Dark unless the visitor picked light.
+  try { document.documentElement.dataset.theme = localStorage.getItem('jellypublic:theme') === '"light"' ? 'light' : 'dark'; }
+  catch { document.documentElement.dataset.theme = 'dark'; }
+</script>
+<style>
+:root {
+  /* Light: cream palette. Dark: neutral dark greys. */
+  --bg: #F5F0E6;          /* cream canvas (gradient on body) */
+  --surface: #FFFDF9;
+  --ink: #2A2D3F;
+  --muted: #464A6D;
+  --line: #E3D9CE;
+  --accent: #464A6D;      /* slate indigo: primary */
+  --accent-soft: #E3D9CE;
+  --on-accent: #F5F0E6;
+  --good: #A86F0B;        /* yellow bar */
+  --pixel-off: #E3D9CE;   /* bar track, neutral chips */
+  --rest: #6E7490;
+  --warn: #A8323F;
+  --warn-soft: #F7E0DD;
+  --shadow: 0 2px 10px rgba(42, 45, 63, .08);
+  --radius-s: 10px;
+  --radius-m: 18px;
+  --font: Ubuntu, "Avenir Next", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: Ubuntu, "Avenir Next", "Segoe UI Variable Display", system-ui, sans-serif;
+}
+/* Dark is the default theme; the toggle switches to light. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1E1E1E; --surface: #2A2A2A; --ink: #F2F2F2; --muted: #A9A9A9; --line: #3E3E3E;
+  --accent: #E6E6E6; --accent-soft: #3E3E3E; --on-accent: #1E1E1E; --good: #E3B341;
+  --pixel-off: #3E3E3E; --rest: #9A9A9A; --warn: #F08A8A; --warn-soft: #4A2B2B; --shadow: none;
+}
+:root[data-theme="light"] { color-scheme: light; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+:root[data-theme="light"] body { background: linear-gradient(135deg, #F5F0E6, #E3D9CE) fixed; }
+body { margin: 0; background: var(--bg) fixed; color: var(--ink); font: 15px/1.45 var(--font); font-variant-numeric: tabular-nums; }
+a { color: var(--accent); }
+button, select, input, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.icon { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -3px; }
+.icon.sm { width: 15px; height: 15px; vertical-align: -2px; }
+
+.topbar { display: flex; justify-content: flex-end; align-items: center; gap: 10px; padding: 16px 28px 0; }
+.theme-toggle { border: 1px solid var(--line); background: var(--surface); color: var(--ink); width: 38px; height: 38px; border-radius: 999px; display: grid; place-items: center; cursor: pointer; flex: none; }
+.theme-toggle:hover { border-color: var(--ink); }
+main { max-width: 1100px; margin: 0 auto; padding: 6px 28px 80px; }
+h1 { font-family: var(--font-display); font-weight: 800; font-size: 32px; line-height: 1.1; letter-spacing: -0.02em; margin: 8px 0 4px; }
+.h1-icon { width: 28px; height: 28px; vertical-align: -3px; margin-right: 8px; color: var(--accent); }
+
+/* Cards, bars, chips */
+.card, .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-m); box-shadow: var(--shadow); }
+.panel { padding: 18px 20px; }
+.bar { display: block; height: 10px; border-radius: 999px; background: var(--pixel-off); overflow: hidden; min-width: 60px; }
+.bar i { display: block; height: 100%; border-radius: 999px; background: var(--rest); }
+.bar.great i { background: var(--accent); }
+.bar.good i { background: var(--good); }
+.legend { margin: 12px 0; }
+.legend summary { cursor: pointer; font-weight: 700; }
+.legend ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.legend li { display: flex; gap: 10px; align-items: center; }
+.legend li b { min-width: 56px; }
+.legend .bar { width: 60px; min-width: 60px; flex: none; }
+.legend .legend-sub { margin: 12px 0 0; font-weight: 700; font-size: 13px; color: var(--muted); }
+.bar.big { height: 14px; }
+@media (prefers-reduced-motion: no-preference) { .bar.big i { animation: grow 520ms ease-out both; } @keyframes grow { from { width: 0; } } }
+.score-line { display: flex; gap: 10px; align-items: center; }
+.score-line .bar { flex: 1; }
+.score-num { font-weight: 800; font-size: 18px; min-width: 28px; text-align: right; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; text-decoration: none; color: var(--ink); white-space: nowrap; }
+.btn:hover { border-color: var(--ink); }
+.btn.primary { background: var(--accent); color: var(--on-accent); border-color: transparent; font-weight: 600; }
+.btn.primary:hover { filter: brightness(1.08); border-color: transparent; }
+.btn.sm { padding: 5px 10px; font-size: 13px; }
+.link-btns { display: inline-flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.badge { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--pixel-off); white-space: nowrap; }
+.badge.gold { background: var(--accent-soft); color: var(--ink); }
+.badge.warn { background: var(--warn-soft); color: var(--warn); }
+.chip { display: inline-flex; gap: 5px; align-items: center; font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--bg); color: var(--muted); }
+.chip.lead { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+
+/* Top deal */
+.topdeal { display: grid; grid-template-columns: auto 1fr auto; gap: 8px 24px; align-items: center; padding: 18px 20px; margin-bottom: 18px; border-left: 5px solid var(--accent); }
+.topdeal .label { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+.topdeal .what { font-size: 19px; font-weight: 700; }
+.topdeal .why { color: var(--muted); }
+.topdeal .big-score { font-family: var(--font-display); font-weight: 800; font-size: 30px; margin-left: 10px; vertical-align: middle; }
+.topdeal .bar { width: 180px; display: inline-block; vertical-align: middle; }
+
+/* Toolbar + sort chips */
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-bottom: 10px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.filters label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.filters input[type="number"] { width: 96px; padding: 6px 9px; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); }
+.filter-toggle { display: none; }
+.sortbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+.sortbar .chip-btn { border: 1px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 5px 12px; cursor: pointer; display: inline-flex; gap: 5px; align-items: center; font-size: 13px; }
+.sortbar .chip-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+/* Listing cards */
+#rows { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.row { padding: 16px 18px; min-width: 0; }
+.card-top { display: flex; gap: 12px; align-items: center; }
+.who { flex: 1; min-width: 0; }
+.what-title { font-weight: 600; display: flex; gap: 6px; align-items: center; min-width: 0; }
+.what-title .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.who .cell-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cell-sub { display: block; color: var(--muted); font-size: 13px; }
+.compare-box { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; flex: none; }
+.card-hero { display: flex; gap: 12px 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 14px 0 10px; }
+.price { font-family: var(--font-display); font-weight: 800; font-size: 32px; line-height: 1; }
+.score { flex: 1; min-width: 200px; max-width: 380px; }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0 28px; margin: 8px 0; }
+.kv > div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.empty { padding: 28px; color: var(--muted); }
+.tier-head { padding: 8px 4px 0; display: flex; align-items: center; font-family: var(--font-display); font-size: 18px; }
+.tier-head > span { display: inline-flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tier-great .icon { color: var(--accent); }
+.tier-note { color: var(--muted); font-size: 13px; font-family: var(--font); }
+.cap-note { padding: 6px 4px; color: var(--muted); font-size: 13px; }
+.show-more { display: flex; justify-content: center; padding: 6px; }
+
+/* Compare bar + dialog */
+.comparebar { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 12px 10px 18px; border-radius: 999px; display: flex; gap: 14px; align-items: center; z-index: 10; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.comparebar .btn { background: var(--accent); color: var(--on-accent); border-color: var(--accent); border-radius: 999px; }
+.comparebar .link { background: none; border: 0; color: var(--bg); cursor: pointer; text-decoration: underline; }
+.toast { position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: var(--radius-s); z-index: 11; }
+dialog { border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--surface); color: var(--ink); padding: 0; width: min(860px, 96vw); }
+dialog::backdrop { background: rgba(10, 14, 20, .5); }
+.dlg-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.dlg-head h2 { margin: 0; font-family: var(--font-display); font-size: 22px; }
+.cmp { width: 100%; border-collapse: collapse; }
+.cmp th, .cmp td { padding: 9px 18px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.cmp th { color: var(--muted); font-weight: 500; width: 26%; }
+.cmp td.better::before { content: ""; display: inline-block; width: 7px; height: 12px; background: var(--accent); margin-right: 7px; vertical-align: -1px; border-radius: 1px; }
+.cmp-summary { padding: 14px 18px; font-size: 16px; }
+.cmp-summary strong { color: var(--accent); }
+
+@media (max-width: 900px) {
+  .topbar { padding: 12px 14px 0; }
+  main { padding: 6px 14px calc(90px + env(safe-area-inset-bottom)); }
+  h1 { font-size: 27px; }
+  .toast { width: max-content; max-width: 92vw; }
+  .topdeal { grid-template-columns: 1fr; }
+  .topdeal .bar { width: 120px; }
+  .filter-toggle { display: inline-flex; }
+  .filters { display: none; width: 100%; }
+  .filters.open { display: flex; }
+  .price { font-size: 28px; }
+  .kv { grid-template-columns: 1fr; }
+}
+</style>
+<style>
+.updated { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+.legend .chips { margin-top: 8px; }
+.legend .rules-note { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+<style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer utilities;</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Icon paths adapted from Lucide (ISC license, lucide.dev). -->
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="18" rx="1"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></symbol>
+  <symbol id="i-score" viewBox="0 0 24 24"><rect x="3" y="10" width="4" height="10"/><rect x="10" y="6" width="4" height="14"/><rect x="17" y="3" width="4" height="17"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-dup" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+<div class="topbar">
+  <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"><svg class="icon"><use href="#i-sun"/></svg></button>
+</div>
+
+<main>
+  <h1><svg class="icon h1-icon" aria-hidden="true"><use href="#i-store"/></svg>Ioniq 5 deals, Denver area</h1>
+  <p class="updated" id="updated"></p>
+  <div id="topdeal"></div>
+
+  <div class="toolbar">
+    <button class="btn filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="filters"><svg class="icon sm" aria-hidden="true"><use href="#i-filter"/></svg>Filters</button>
+    <div class="filters" id="filters">
+      <label><input type="checkbox" id="f-cpo"> Certified only</label>
+      <label>Max $ <input type="number" id="f-price" inputmode="numeric" step="500" placeholder="any"></label>
+      <label>Max mi <input type="number" id="f-miles" inputmode="numeric" step="1000" placeholder="any"></label>
+    </div>
+  </div>
+
+  <div class="sortbar" id="thead" role="group" aria-label="Sort listings"></div>
+  <div id="rows"></div>
+
+  <details class="panel legend">
+    <summary><svg class="icon sm" aria-hidden="true"><use href="#i-help"/></svg> How to read the score</summary>
+    <p class="legend-sub">Search rules</p>
+    <div class="chips">
+      <span class="chip">Ioniq 5 Limited</span>
+      <span class="chip">2025 or newer first, 2024 if a great deal</span>
+      <span class="chip">Under 30,000 mi</span>
+      <span class="chip">Under $35,000</span>
+      <span class="chip">Used or Hyundai Certified</span>
+      <span class="chip">No salvage title</span>
+      <span class="chip">No accidents</span>
+    </div>
+    <p class="rules-note">A car with no history report is marked "Unverified history".</p>
+    <p class="legend-sub">Colors</p>
+    <ul>
+      <li><b>2025+</b> Always shown first, at any score.</li>
+      <li><span class="bar great"><i style="width:100%"></i></span><b>50+</b> Great deal. A 2024 needs this to show by default.</li>
+      <li><span class="bar good"><i style="width:100%"></i></span><b>35-49</b> Good. Behind "Show more".</li>
+      <li><span class="bar"><i style="width:100%"></i></span><b>&lt;35</b> The rest: pricier or unverified.</li>
+    </ul>
+    <p class="legend-sub">Score points (max 90)</p>
+    <ul>
+      <li><b>45</b> Price vs. the median of tracked cars. At the median = 22.5; each 1% under adds 2.25 (0 to 45).</li>
+      <li><b>25</b> Low miles. 25 at 0 mi, falls to 0 at 30,000.</li>
+      <li><b>15</b> Hyundai Certified.</li>
+      <li><b>5</b> Model year 2025 or newer.</li>
+    </ul>
+    <p class="legend-sub">Example: $29,900, 24,008 mi, Certified, 2024, median $32,988</p>
+    <ul>
+      <li><b>44</b> Price (about 9% under the median)</li>
+      <li><b>5</b> Miles</li>
+      <li><b>15</b> Certified</li>
+      <li><b>0</b> Year</li>
+      <li><b>64</b> Total, a Great deal</li>
+    </ul>
+    <p class="legend-sub">Not scored</p>
+    <ul>
+      <li><b>Drop</b> Price drops are shown, not scored. Check them by hand.</li>
+    </ul>
+  </details>
+
+  <footer>Prices change fast. Check the listing before you go.</footer>
+</main>
+
+<div class="comparebar" id="comparebar" hidden>
+  <span id="compare-count"></span>
+  <button class="btn" id="compare-open"><svg class="icon sm" aria-hidden="true"><use href="#i-compare"/></svg>Compare</button>
+  <button class="link" id="compare-clear">Clear</button>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog id="compare-dialog" aria-labelledby="cmp-title">
+  <div class="dlg-head"><h2 id="cmp-title">Compare</h2><button class="btn" id="compare-close" aria-label="Close"><svg class="icon sm" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div id="compare-body"></div>
+</dialog>
+
+<script id="data" type="application/json">{"updatedOn":"2026-12-28","cars":[{"key":"c1","year":2024,"price":31100,"miles":16032,"certified":true,"dealer":"Stevinson Hyundai of Frederick","color":"Cyber Gray","score":61,"why":"$1.8k under median; Hyundai CPO; 16k mi","priceDrop":1000,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467134720"}]},{"key":"c2","year":2024,"price":30788,"miles":24013,"certified":true,"dealer":"McDonald Hyundai","color":"Gravity Gold (matte Gold)","score":57,"why":"$2.1k under median; Hyundai CPO; 24k mi","priceDrop":481,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf1ru272305/"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/793054516"}]},{"key":"c3","year":2024,"price":31573,"miles":17555,"certified":true,"dealer":"Arapahoe Hyundai","color":"Atlas White","score":57,"why":"$1.3k under median; Hyundai CPO; 17.6k mi","priceDrop":224,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.arapahoehyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-in-denver-f3226060ac183fb1210a625a50bac1f4.htm"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/796613026"}]},{"key":"c4","year":2024,"price":32767,"miles":8731,"certified":true,"dealer":"Schomp Hyundai","color":"Abyss Black","score":56,"why":"Near median price; 8.7k mi; Hyundai CPO","priceDrop":201,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://schomphyundai.com/inventory/Used-2024-Hyundai-IONIQ_5-Limited_AWD-KM8KRDDF6RU334930"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467412752"}]},{"key":"c5","year":2024,"price":29886,"miles":15468,"certified":false,"dealer":"Crossroads Hyundai","color":"Gravity Gold (matte Gold)","score":55,"why":"$3k under median; 15.5k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/799529651"}]},{"key":"c6","year":2024,"price":29889,"miles":18000,"certified":false,"dealer":"Emich KIA","color":"Cyber Gray","score":53,"why":"$3k under median; 18k mi","priceDrop":110,"historyVerified":true,"possibleDuplicate":false,"notes":["verify price"],"links":[{"label":"Cars.com","url":"https://www.cars.com/vehicledetail/a647cbe6-7ed2-404c-a50e-e2493ad1ca97/"}]},{"key":"c7","year":2024,"price":31138,"miles":24920,"certified":true,"dealer":"Arapahoe Hyundai","color":"Atlas White","score":53,"why":"$1.7k under median; Hyundai CPO; 24.9k mi","priceDrop":659,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.arapahoehyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-in-denver-216eafdcac1828967b95548bb07514e4.htm"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/797295253"}]},{"key":"c8","year":2024,"price":33599,"miles":5945,"certified":true,"dealer":"McDonald Hyundai","color":"Abyss Black","score":52,"why":"5.9k mi; $746 over median; Hyundai CPO","priceDrop":645,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf1ru321373/"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/797283442"}]},{"key":"c9","year":2024,"price":29497,"miles":21800,"certified":false,"dealer":"EchoPark - Thornton","color":"Abyss Black","score":52,"why":"$3.4k under median; 21.8k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/797898482"}]},{"key":"c10","year":2024,"price":29497,"miles":21064,"certified":false,"dealer":"EchoPark - Thornton","color":"Abyss Black","score":52,"why":"$3.4k under median; 21.1k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466730782"}]},{"key":"c11","year":2024,"price":31987,"miles":19861,"certified":true,"dealer":"Schomp Mazda","color":"Cyber Gray","score":52,"why":"$866 under median; Hyundai CPO; 19.9k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://schomphyundai.com/inventory/Used-2024-Hyundai-IONIQ_5-Limited_AWD-KM8KRDDF5RU293660"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/793724449"}]},{"key":"c12","year":2024,"price":32800,"miles":13629,"certified":true,"dealer":"Hyundai Of Greeley","color":"Atlas White","score":52,"why":"Near median price; Hyundai CPO; 13.6k mi","priceDrop":900,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/796944654"}]},{"key":"c13","year":2024,"price":31988,"miles":21586,"certified":true,"dealer":"Phil Long Hyundai of Chapel Hills","color":"Lucid Blue","score":50,"why":"$865 under median; Hyundai CPO; 21.6k mi","priceDrop":1000,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.coloradospringshyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-5f6ad9b0ac1857f472ee0864a0232380.htm"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466510721"}]},{"key":"c14","year":2024,"price":31988,"miles":22307,"certified":true,"dealer":"Phil Long Hyundai of Chapel Hills","color":"Cyber Gray","score":50,"why":"$865 under median; Hyundai CPO; 22.3k mi","priceDrop":1000,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.coloradospringshyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-5f6adeafac180d667356789db0991f8c.htm"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466510719"}]},{"key":"c15","year":2024,"price":31897,"miles":22748,"certified":true,"dealer":"Arapahoe Hyundai","color":"Shooting Star (Matte Gray)","score":50,"why":"$956 under median; Hyundai CPO; 22.7k mi","priceDrop":446,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.arapahoehyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-in-denver-458853c4ac1818ab06a348db0e29535e.htm"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/797876819"}]},{"key":"c16","year":2024,"price":32182,"miles":21933,"certified":true,"dealer":"McDonald Hyundai","color":"Atlas White","score":49,"why":"$671 under median; Hyundai CPO; 21.9k mi","priceDrop":595,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf6ru252423/"},{"label":"Cars.com","url":"https://www.cars.com/vehicledetail/8ca5c860-9c11-4ebd-95eb-143761c4ae34/"}]},{"key":"c17","year":2024,"price":31988,"miles":23660,"certified":true,"dealer":"Phil Long Hyundai of Chapel Hills","color":"Atlas White","score":49,"why":"$865 under median; Hyundai CPO; 23.7k mi","priceDrop":1000,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.coloradospringshyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-5f6accebac184b5f90823fa9572aa687.htm"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/798285022"}]},{"key":"c18","year":2024,"price":31988,"miles":24485,"certified":true,"dealer":"Phil Long Hyundai of Chapel Hills","color":"Lucid Blue","score":48,"why":"$865 under median; Hyundai CPO; 24.5k mi","priceDrop":500,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.coloradospringshyundai.com/certified/Hyundai/2024-Hyundai-IONIQ-5-6200a2f7ac180d667356789d31165b5d.htm"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/798337038"}]},{"key":"c19","year":2024,"price":33502,"miles":14122,"certified":true,"dealer":"McDonald Hyundai","color":"Abyss Black","score":46,"why":"$649 over median; Hyundai CPO; 14.1k mi","priceDrop":151,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf7ru296060/"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/798675445"}]},{"key":"c20","year":2024,"price":32294,"miles":24836,"certified":true,"dealer":"Phil Long Hyundai of Motor City","color":"Shooting Star (matte Gray)","score":46,"why":"$559 under median; Hyundai CPO; 24.8k mi","priceDrop":200,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.hyundaicoloradosprings.com/certified/Hyundai/2024-Hyundai-IONIQ-5-f18d1396ac180048e88f6d7e28513b2b.htm"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/792692470"}]},{"key":"c21","year":2024,"price":33084,"miles":19424,"certified":true,"dealer":"McDonald Hyundai","color":"Lucid Blue","score":45,"why":"Near median price; Hyundai CPO; 19.4k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf8ru333617/"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467687393"}]},{"key":"c22","year":2024,"price":33322,"miles":17564,"certified":true,"dealer":"McDonald Hyundai","color":"Atlas White","score":45,"why":"$469 over median; Hyundai CPO; 17.6k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf9ru322920/"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467573599"}]},{"key":"c23","year":2024,"price":33729,"miles":13220,"certified":true,"dealer":"McDonald Hyundai","color":"Shooting Star (matte Gray)","score":45,"why":"$876 over median; Hyundai CPO; 13.2k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf4ru312019/"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467573600"}]},{"key":"c24","year":2024,"price":30788,"miles":20843,"certified":false,"dealer":"Crossroads Hyundai Of Loveland","color":"Abyss Black","score":44,"why":"$2.1k under median; 20.8k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467366937"}]},{"key":"c25","year":2024,"price":34797,"miles":6007,"certified":true,"dealer":"Mountain Hyundai","color":"Teal","score":44,"why":"6k mi; Hyundai CPO; $1.9k over median","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"Dealer site","url":"https://www.themountainhyundai.com/auto/used-2024-hyundai-ioniq-5-limited/127554848/"}]},{"key":"c26","year":2024,"price":30295,"miles":26965,"certified":false,"dealer":"Crossroads Hyundai","color":"Abyss Black","score":43,"why":"$2.6k under median; 27k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Cars.com","url":"https://www.cars.com/vehicledetail/17bc2f1b-103b-4775-8d3a-e7612fcb6ab4/"}]},{"key":"c27","year":2024,"price":33492,"miles":18036,"certified":true,"dealer":"McDonald Hyundai","color":"Lucid Blue","score":43,"why":"$639 over median; Hyundai CPO; 18k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf8ru319443/"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/796796745"}]},{"key":"c28","year":2024,"price":33381,"miles":18794,"certified":true,"dealer":"McDonald Hyundai","color":"Cyber Gray","score":43,"why":"$528 over median; Hyundai CPO; 18.8k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf3ru314263/"},{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467352378"}]},{"key":"c29","year":2024,"price":34287,"miles":12320,"certified":true,"dealer":"Mountain Hyundai","color":"Gold","score":42,"why":"Hyundai CPO; 12.3k mi; $1.4k over median","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"Dealer site","url":"https://www.themountainhyundai.com/auto/used-2024-hyundai-ioniq-5-limited/127539514/"}]},{"key":"c30","year":2024,"price":29997,"miles":29817,"certified":false,"dealer":"EchoPark - Thornton","color":"Lucid Blue","score":42,"why":"$2.9k under median; 29.8k mi","priceDrop":700,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466379161"}]},{"key":"c31","year":2024,"price":31487,"miles":18348,"certified":false,"dealer":"EchoPark - Thornton","color":"Shooting Star (matte Gray)","score":42,"why":"$1.4k under median; 18.3k mi","priceDrop":210,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466209199"}]},{"key":"c32","year":2024,"price":31998,"miles":14286,"certified":false,"dealer":"Carmax South Broadway","color":null,"score":41,"why":"$855 under median; 14.3k mi","priceDrop":1000,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/464096908"}]},{"key":"c33","year":2024,"price":32906,"miles":24977,"certified":true,"dealer":"McDonald Hyundai","color":"Lucid Blue","score":41,"why":"Near median price; Hyundai CPO; 25k mi","priceDrop":292,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Dealer site","url":"https://www.mcdonaldhyundai.com/inventory/certified-used-2024-hyundai-ioniq-5-limited-awd-4d-sport-utility-km8krddf9ru275405/"},{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/793055055"}]},{"key":"c34","year":2024,"price":31289,"miles":22146,"certified":false,"dealer":"Mike Ward INFINITI","color":"Lucid Blue","score":40,"why":"$1.6k under median; 22.1k mi","priceDrop":false,"historyVerified":true,"possibleDuplicate":false,"notes":[],"links":[{"label":"Autotrader","url":"https://www.autotrader.com/cars-for-sale/vehicle/797071107"}]},{"key":"c35","year":2024,"price":31998,"miles":19170,"certified":false,"dealer":"Carmax Colorado Springs","color":null,"score":37,"why":"$855 under median; 19.2k mi","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467658635"}]},{"key":"c36","year":2024,"price":30998,"miles":29265,"certified":false,"dealer":"Carmax West 104th Ave","color":null,"score":36,"why":"$1.9k under median; 29.3k mi","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/465758657"}]},{"key":"c37","year":2024,"price":32998,"miles":14334,"certified":false,"dealer":"Carmax Colorado Springs","color":null,"score":35,"why":"Near median price; 14.3k mi","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466269138"}]},{"key":"c38","year":2024,"price":32998,"miles":13679,"certified":false,"dealer":"Carmax Colorado Springs","color":null,"score":35,"why":"Near median price; 13.7k mi","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466309245"}]},{"key":"c39","year":2024,"price":31998,"miles":22522,"certified":false,"dealer":"Carmax Parker","color":null,"score":35,"why":"$855 under median; 22.5k mi","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/467474518"}]},{"key":"c40","year":2024,"price":31998,"miles":23577,"certified":false,"dealer":"Carmax Colorado Springs","color":null,"score":34,"why":"$855 under median; 23.6k mi","priceDrop":false,"historyVerified":false,"possibleDuplicate":false,"notes":["verify history"],"links":[{"label":"CarGurus","url":"https://www.cargurus.com/Cars/listing/466895202"}]}]}</script>
+<script>
+                                                       
+                                                     
+
+const $ =                                      (s        ) => document.querySelector(s)     ;
+const esc = (s         ) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] ));
+const icon = (id        , cls = 'sm') => `<svg class="icon ${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const money = (n               ) => (typeof n === 'number' ? '$' + n.toLocaleString('en-US') : '—');
+const kmi = (n               ) => (typeof n === 'number' ? (n >= 1000 ? (Math.round(n / 100) / 10).toString().replace(/\.0$/, '') + 'k' : n) + ' mi' : '—');
+const fmtDate = (d               ) => (d ? new Date(d.length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '—');
+
+// 2025 or newer leads at any score; a 2024 has to be a Great deal to show by default.
+const NEWER = 2025;
+const GREAT = 50;
+const GOOD = 35;
+const TIERS                                                                  = [
+  { key: 'newer', label: `${NEWER} or newer`, icon: 'spark', note: 'first choice, any score' },
+  { key: 'great', label: 'Great deals on a 2024', icon: 'score', note: `score ${GREAT}+` },
+  { key: 'good', label: 'Good 2024s', icon: 'check', note: `score ${GOOD}-${GREAT - 1}` },
+  { key: 'rest', label: 'The rest', icon: 'help', note: `under ${GOOD}: pricier or unverified` },
+];
+const isNewer = (l        ) => (l.year ?? 0) >= NEWER;
+const byDeal = (a        , b        ) => Number(isNewer(b)) - Number(isNewer(a)) || b.score - a.score;
+const tierOf = (l        )       => (isNewer(l) ? 'newer' : l.score >= GREAT ? 'great' : l.score >= GOOD ? 'good' : 'rest');
+
+// Score as a thick progress bar: green = great, yellow = good, gray = the rest.
+function meter(score        , big = false) {
+  const n = Math.max(0, Math.min(90, Math.round(score ?? 0)));
+  const t = n >= GREAT ? 'great' : n >= GOOD ? 'good' : 'rest';
+  return `<span class="bar ${t}${big ? ' big' : ''}" role="img" aria-label="Deal score ${n} of 90"><i style="width:${Math.round((n / 90) * 100)}%"></i></span>`;
+}
+
+const WHY_ICON                          = [[/median/, 'tag'], [/ mi$/, 'gauge'], [/CPO/, 'shield'], [/drop/, 'down'], [/model/, 'spark']];
+const whyHtml = (why        ) => (why || '').split('; ').filter(Boolean).map((p, i) => {
+  const ic = WHY_ICON.find(([re]) => re.test(p))?.[1] ?? 'check';
+  return `<span class="chip${i === 0 ? ' lead' : ''}">${icon(ic)}${esc(p)}</span>`;
+}).join('');
+
+function renderCompareBar(picked        ) {
+  $('#comparebar').hidden = picked === 0;
+  $('#compare-count').textContent = picked === 1 ? '1 picked. Pick one more.' : `${picked} picked`;
+  $                   ('#compare-open').disabled = picked < 2;
+}
+
+                                                               
+// "$500 cheaper", "8k fewer miles": how the better-scoring car differs.
+function priceMilesDiffs(w          , o          )           {
+  const diffs           = [];
+  if (w.price != null && o.price != null && w.price !== o.price) diffs.push(w.price < o.price ? `${money(o.price - w.price)} cheaper` : `${money(w.price - o.price)} more`);
+  if (w.miles != null && o.miles != null && w.miles !== o.miles) diffs.push(w.miles < o.miles ? `${kmi(o.miles - w.miles).replace(' mi', '')} fewer miles` : `${kmi(w.miles - o.miles).replace(' mi', '')} more miles`);
+  return diffs;
+}
+
+let toastTimer = 0;
+function toast(msg        ) {
+  const t = $('#toast');
+  t.textContent = msg; t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = window.setTimeout(() => { t.hidden = true; }, 2600);
+}
+
+function syncThemeButton() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  const b = $('#theme-toggle');
+  b.innerHTML = icon(dark ? 'sun' : 'moon', '');
+  b.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  b.title = b.getAttribute('aria-label') ?? '';
+}
+
+                                                         
+
+                                                   ;
+                                                                              
+
+(() => {
+  const DATA = JSON.parse(document.getElementById('data') .textContent )              ;
+  const cars = DATA.cars;
+  // Prefixed so nothing else in this browser's storage collides.
+  const K = 'jellypublic:';
+  const store = {
+    get   (k        , d   )    { try { const v = localStorage.getItem(K + k); return v == null ? d : JSON.parse(v)     ; } catch { return d; } },
+    set(k        , v         )       { try { localStorage.setItem(K + k, JSON.stringify(v)); } catch { /* storage off */ } },
+  };
+  const linkTo = (url        , cls        , inner        ) => `<a${cls ? ` class="${cls}"` : ''} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
+
+  const state = {
+    sort: { key: 'score'           , dir: -1 },
+    filters: store.get         ('filters', { cpo: false, price: null, miles: null }),
+    // Not saved: the keys can change between visits.
+    compare: []            ,
+    showAll: store.get         ('showAll', false),
+  };
+
+  const byKey                            = Object.fromEntries(cars.map((c) => [c.key, c]));
+
+
+  function badges(c           ) {
+    const b           = [];
+    if (c.certified && !c.why.includes('CPO')) b.push(`<span class="badge gold">${icon('shield')}CPO</span>`);
+    if (c.priceDrop && !/drop/.test(c.why)) b.push(`<span class="badge gold">${icon('down')}${typeof c.priceDrop === 'number' ? '−' + money(c.priceDrop) : 'Price drop'}</span>`);
+    if (c.score >= GREAT && state.sort.key !== 'score') b.push(`<span class="badge gold">${icon('score')}Great deal</span>`);
+    if (!c.historyVerified) b.push(`<span class="badge warn">${icon('alert')}Unverified history</span>`);
+    for (const note of c.notes) {
+      // "Unverified history" already says it.
+      if (note === 'verify history' && !c.historyVerified) continue;
+      b.push(`<span class="badge warn">${icon('alert')}${esc(note.charAt(0).toUpperCase() + note.slice(1))}</span>`);
+    }
+    if (c.possibleDuplicate) b.push(`<span class="badge" title="Matched to another site by miles and price, not VIN">${icon('dup')}Possible duplicate</span>`);
+    return b.join('');
+  }
+
+  function visible()              {
+    const f = state.filters;
+    const { key, dir } = state.sort;
+    return cars.filter((c) => {
+      if (f.cpo && !c.certified) return false;
+      if (f.price && (c.price == null || c.price > f.price)) return false;
+      if (f.miles && (c.miles == null || c.miles > f.miles)) return false;
+      return true;
+    }).sort((a, b) => {
+      if (key === 'score' && isNewer(a) !== isNewer(b)) return isNewer(a) ? -1 : 1;
+      const av = a[key];
+      const bv = b[key];
+      if (av === bv) return b.score - a.score;
+      // A missing value goes last, whichever way the sort runs.
+      if (av == null || bv == null) return av == null ? 1 : -1;
+      return (av > bv ? 1 : -1) * dir;
+    });
+  }
+
+  const SORTS                                   = [['Score', 'score', 'score'], ['Price', 'price', 'tag'], ['Miles', 'miles', 'gauge'], ['Year', 'year', 'calendar']];
+  function renderHead() {
+    $('#thead').innerHTML = `<span>Sort by</span>` + SORTS.map(([label, key, ic]) => {
+      const on = state.sort.key === key;
+      return `<button class="chip-btn" data-sort="${key}" aria-pressed="${on}">${icon(ic)}${label}${on ? (state.sort.dir < 0 ? ' ↓' : ' ↑') : ''}</button>`;
+    }).join('');
+  }
+
+  function renderRow(c           ) {
+    const buttons = c.links.map((k) => {
+      const dealer = k.label === 'Dealer site';
+      return linkTo(k.url, `btn sm${dealer ? ' primary' : ''}`, icon(dealer ? 'store' : 'out') + esc(k.label));
+    }).join('');
+    return `<article class="card row" data-key="${esc(c.key)}">
+      <div class="card-top">
+        <input type="checkbox" class="compare-box" data-compare="${esc(c.key)}" ${state.compare.includes(c.key) ? 'checked' : ''} aria-label="Compare the ${esc(c.year)} at ${esc(c.dealer)}, ${money(c.price)}">
+        <div class="who"><span class="what-title">${icon('store')} <span class="name">${esc(c.dealer)}</span></span><span class="cell-sub">${c.color ? esc(c.color) + ', ' : ''}${c.certified ? 'Hyundai Certified' : 'Used'}</span></div>
+        <span class="link-btns">${buttons}</span>
+      </div>
+      <div class="card-hero">
+        <div><div class="price">${money(c.price)}</div><span class="cell-sub">asking price</span></div>
+        <div class="score"><span class="cell-sub">Deal score</span><div class="score-line">${meter(c.score)}<span class="score-num">${c.score}</span></div></div>
+      </div>
+      <dl class="kv">
+        <div><dt>Miles</dt><dd>${kmi(c.miles)}</dd></div>
+        <div><dt>Year</dt><dd>${esc(c.year ?? '—')}</dd></div>
+      </dl>
+      <div class="chips">${whyHtml(c.why)}${badges(c)}</div>
+    </article>`;
+  }
+
+  function renderTop() {
+    const best = [...cars].sort(byDeal)[0];
+    if (!best) { $('#topdeal').innerHTML = ''; return; }
+    const link = best.links[0];
+    $('#topdeal').innerHTML = `<div class="topdeal card">
+      <div><div class="label">Top deal right now</div>${meter(best.score, true)}<span class="big-score">${best.score}</span></div>
+      <div><div class="what">${money(best.price)}, ${kmi(best.miles)}, ${esc(best.year ?? '—')} ${esc(best.color ?? '')}</div>
+        <div class="why">${esc(best.dealer)}. ${esc(best.why)}</div></div>
+      <div>${link ? linkTo(link.url, 'btn primary', icon('out') + 'Open listing') : ''}</div>
+    </div>`;
+  }
+
+  // 2025+ and great 2024 deals lead; everything else waits behind one button.
+  function renderRows() {
+    if (!cars.length) {
+      $('#rows').innerHTML = `<div class="empty">No deals right now. Check back in a day or two.</div>`;
+      return;
+    }
+    const rows = visible();
+    if (!rows.length) {
+      $('#rows').innerHTML = `<div class="empty">No listings match these filters. Clear a filter to see more.</div>`;
+      return;
+    }
+    const shown = rows.filter((c) => state.showAll || tierOf(c) === 'newer' || tierOf(c) === 'great');
+    const groups = TIERS.map((t) => ({ ...t, rows: shown.filter((c) => tierOf(c) === t.key) })).filter((g) => g.rows.length);
+    const head = (g                         ) => `<div class="tier-head tier-${g.key}"><span>${icon(g.icon)}<strong>${g.label}</strong> <span class="tier-note">${g.note}</span></span></div>`;
+    let html = state.sort.key === 'score' ? groups.map((g) => head(g) + g.rows.map(renderRow).join('')).join('') : shown.map(renderRow).join('');
+    if (!shown.length) html = `<div class="empty">${icon('help')} No great 2024 deals (score ${GREAT}+) match right now.</div>`;
+    if (!rows.some(isNewer)) html = `<div class="cap-note">${icon('spark')} No ${NEWER} or newer cars match right now. They go here first when one shows up.</div>` + html;
+    if (rows.some((c) => tierOf(c) === 'good' || tierOf(c) === 'rest')) {
+      html += `<div class="show-more"><button class="btn" id="toggle-all">${icon(state.showAll ? 'x' : 'plus')}${state.showAll ? 'Show top picks only' : 'Show more'}</button></div>`;
+    }
+    $('#rows').innerHTML = html;
+  }
+
+
+
+  function openCompare() {
+    const [a, b] = state.compare.map((key) => byKey[key]);
+    if (!a || !b) return;
+    const lower = (k                            )                     => {
+      const av = a[k]; const bv = b[k];
+      return av == null || bv == null || av === bv ? [false, false] : [av < bv, bv < av];
+    };
+    const [aOlder, bOlder] = lower('year');
+    const wins = (x         , y         )                     => [x && !y, y && !x];
+    const score = (c           ) => `${meter(c.score)} <span class="score-num">${c.score}</span>`;
+    const history = (c           ) => (c.historyVerified ? 'Clean, no accidents' : 'Unverified');
+    const open = (c           ) => (c.links[0] ? linkTo(c.links[0].url, '', icon('out') + 'Open') : '—');
+    const rows                                                      = [
+      ['Score', score(a), score(b), [false, false]],
+      ['Price', money(a.price), money(b.price), lower('price')],
+      ['Miles', kmi(a.miles), kmi(b.miles), lower('miles')],
+      ['Year', esc(a.year ?? '—'), esc(b.year ?? '—'), [bOlder, aOlder]],
+      ['Certified?', a.certified ? 'Hyundai Certified' : 'Used', b.certified ? 'Hyundai Certified' : 'Used', wins(a.certified, b.certified)],
+      ['History', history(a), history(b), wins(a.historyVerified, b.historyVerified)],
+      ['Color', esc(a.color ?? '—'), esc(b.color ?? '—'), [false, false]],
+      ['Dealer', esc(a.dealer), esc(b.dealer), [false, false]],
+      ['Listing', open(a), open(b), [false, false]],
+    ];
+    const [w, o] = a.score >= b.score ? [a, b] : [b, a];
+    const diffs = priceMilesDiffs(w, o);
+    const label = (c           ) => `${money(c.price)} ${esc(c.color ?? '')} at ${esc(c.dealer)}`;
+    $('#compare-body').innerHTML = `
+      <div class="cmp-summary">Better deal: <strong>${label(w)}</strong> (${w.score} vs ${o.score})${diffs.length ? `. It is ${diffs.join(', ')}.` : '.'}</div>
+      <table class="cmp"><thead><tr><th></th><th>${label(a)}</th><th>${label(b)}</th></tr></thead><tbody>
+      ${rows.map(([k, va, vb, [ba, bb]]) => `<tr><th>${k}</th><td class="${ba ? 'better' : ''}">${va}</td><td class="${bb ? 'better' : ''}">${vb}</td></tr>`).join('')}
+      </tbody></table>`;
+    $                   ('#compare-dialog').showModal();
+  }
+
+  // --- Events ---
+  document.addEventListener('click', (e) => {
+    const t = e.target               ;
+    if (t.closest('#toggle-all')) {
+      state.showAll = !state.showAll;
+      store.set('showAll', state.showAll);
+      renderRows();
+      return;
+    }
+    const sortBtn = t.closest             ('[data-sort]');
+    if (sortBtn) {
+      const key = sortBtn.dataset.sort           ;
+      state.sort = state.sort.key === key ? { key, dir: -state.sort.dir } : { key, dir: key === 'score' || key === 'year' ? -1 : 1 };
+      renderHead(); renderRows();
+    }
+  });
+  document.addEventListener('change', (e) => {
+    const t = e.target                    ;
+    const key = t.dataset.compare;
+    if (!key) return;
+    if (t.checked) {
+      if (state.compare.length >= 2) { t.checked = false; toast('Uncheck one to compare a different pair.'); return; }
+      state.compare.push(key);
+    } else state.compare = state.compare.filter((x) => x !== key);
+    renderCompareBar(state.compare.length);
+  });
+  const syncFilters = () => {
+    state.filters = {
+      cpo: $                  ('#f-cpo').checked,
+      price: Number($                  ('#f-price').value) || null, miles: Number($                  ('#f-miles').value) || null,
+    };
+    store.set('filters', state.filters);
+    renderRows();
+  };
+  $('#f-cpo').addEventListener('change', syncFilters);
+  ['#f-price', '#f-miles'].forEach((s) => $(s).addEventListener('input', syncFilters));
+  $                  ('#f-cpo').checked = !!state.filters.cpo;
+  $                  ('#f-price').value = String(state.filters.price ?? '');
+  $                  ('#f-miles').value = String(state.filters.miles ?? '');
+  $('#filter-toggle').addEventListener('click', (e) => {
+    const open = $('#filters').classList.toggle('open');
+    (e.currentTarget               ).setAttribute('aria-expanded', String(open));
+  });
+
+  $('#compare-open').addEventListener('click', openCompare);
+  $('#compare-clear').addEventListener('click', () => { state.compare = []; renderRows(); renderCompareBar(state.compare.length); });
+  $('#compare-close').addEventListener('click', () => $                   ('#compare-dialog').close());
+
+  $('#theme-toggle').addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    store.set('theme', next);
+    syncThemeButton();
+  });
+  syncThemeButton();
+
+  $('#updated').textContent = DATA.updatedOn ? `Updated ${fmtDate(DATA.updatedOn)}` : '';
+  renderHead(); renderTop(); renderRows(); renderCompareBar(state.compare.length);
+})();
+
+
+</script>
+</body>
+</html>
